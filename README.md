@@ -36,6 +36,4 @@ npm run dev
 
 Без переменной `VITE_API_BASE_URL` каталог запрашивается из `public/products.json`, а заказ подтверждается локальной имитацией ответа. Для подключения backend создайте `.env.local` и укажите, например, `VITE_API_BASE_URL=https://api.example.com`. Ожидаются `GET /products`, `GET /products/:id` и `POST /orders`; последний принимает JSON.
 
-Подробные объяснения и вопросы к защите — в [`MATERIAL-KR5.md`](./MATERIAL-KR5.md).
-
 Автор: Бараев Роман Олегович, ЭФБО-04-25.
